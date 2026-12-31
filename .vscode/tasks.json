@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run app (javafx:run)",
+      "type": "shell",
+      "command": ".\\mvnw.cmd -q javafx:run",
+      "windows": { "command": ".\\mvnw.cmd -q javafx:run" },
+      "linux": { "command": "./mvnw -q javafx:run" },
+      "osx": { "command": "./mvnw -q javafx:run" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build + test (mvnw verify)",
+      "type": "shell",
+      "command": ".\\mvnw.cmd verify",
+      "linux": { "command": "./mvnw verify" },
+      "osx": { "command": "./mvnw verify" },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run app (2D fallback, no 3D)",
+      "type": "shell",
+      "command": ".\\mvnw.cmd -q javafx:run -Djavafx.args=-Ddelivery.graphics=2d",
+      "linux": { "command": "./mvnw -q javafx:run -Djavafx.args=-Ddelivery.graphics=2d" },
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Delivery Management System (JavaFX App)",
+      "request": "launch",
+      "mainClass": "com.deliveryapp.App",
+      "projectName": "delivery-management-system",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Delivery Management System (2D fallback)",
+      "request": "launch",
+      "mainClass": "com.deliveryapp.App",
+      "projectName": "delivery-management-system",
+      "vmArgs": "-Ddelivery.graphics=2d",
+      "console": "integratedTerminal"
+    }
+  ]
+}
